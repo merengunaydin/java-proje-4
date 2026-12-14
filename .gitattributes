@@ -1,0 +1,21 @@
+# Text files are stored with LF in the repository and converted to the
+# platform's line ending on checkout.
+* text=auto
+
+# Shell scripts must keep LF on every platform, otherwise they fail on
+# macOS and Linux with "sh\r: not found".
+*.sh    text eol=lf
+mvnw    text eol=lf
+
+# Windows scripts keep CRLF.
+*.bat   text eol=crlf
+*.cmd   text eol=crlf
+
+# Binary files: never convert or diff.
+*.png   binary
+*.jpg   binary
+*.jar   binary
+*.db    binary
+*.docx  binary
+*.pptx  binary
+*.pdf   binary

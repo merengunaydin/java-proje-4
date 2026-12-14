@@ -1,0 +1,187 @@
+/* Campus Food Sharing - JavaFX stylesheet */
+
+.root {
+    -fx-font-family: "System";
+    -fx-font-size: 13px;
+    -fx-base: #f4f7f4;
+    -fx-accent: #2e7d32;
+    -fx-focus-color: #43a047;
+    -fx-faint-focus-color: #43a04722;
+    -fx-background-color: #f4f7f4;
+}
+
+/* ---------- login / register ---------- */
+.login-background {
+    -fx-background-color: linear-gradient(to bottom right, #2e7d32, #81c784);
+}
+
+.card {
+    -fx-background-color: white;
+    -fx-background-radius: 12;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.25), 18, 0.2, 0, 4);
+}
+
+.app-title {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1b5e20;
+}
+
+.subtitle {
+    -fx-text-fill: #555;
+}
+
+/* ---------- header ---------- */
+.header {
+    -fx-background-color: #2e7d32;
+}
+
+.header-title {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+.header-user {
+    -fx-text-fill: #e8f5e9;
+}
+
+.connection-ok {
+    -fx-text-fill: #c8e6c9;
+}
+
+.connection-lost {
+    -fx-text-fill: #ffcdd2;
+    -fx-font-weight: bold;
+}
+
+/* ---------- common ---------- */
+.section-title {
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1b5e20;
+}
+
+.hint {
+    -fx-text-fill: #666;
+}
+
+.error-text {
+    -fx-text-fill: #c62828;
+}
+
+.success-text {
+    -fx-text-fill: #2e7d32;
+    -fx-font-weight: bold;
+}
+
+.button.primary {
+    -fx-background-color: #2e7d32;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-padding: 7 16 7 16;
+}
+
+.button.primary:hover {
+    -fx-background-color: #388e3c;
+}
+
+.button.primary:disabled {
+    -fx-opacity: 0.5;
+}
+
+.button.danger {
+    -fx-text-fill: #c62828;
+}
+
+.tab-pane .tab {
+    -fx-padding: 4 14 4 14;
+}
+
+.tab-pane .tab:selected {
+    -fx-background-color: white;
+}
+
+.tab-pane .tab:selected .tab-label {
+    -fx-text-fill: #1b5e20;
+    -fx-font-weight: bold;
+}
+
+/* ---------- tables ---------- */
+.table-view {
+    -fx-background-color: white;
+}
+
+.table-row-cell.expiring-soon {
+    -fx-background-color: #fff3e0;
+}
+
+.table-row-cell.expiring-soon:selected {
+    -fx-background-color: #ef6c00;
+}
+
+.badge {
+    -fx-padding: 2 8 2 8;
+    -fx-background-radius: 10;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+.badge-active, .badge-available {
+    -fx-background-color: #e8f5e9;
+    -fx-text-fill: #2e7d32;
+}
+
+.badge-collected, .badge-sold_out {
+    -fx-background-color: #e3f2fd;
+    -fx-text-fill: #1565c0;
+}
+
+.badge-cancelled, .badge-removed {
+    -fx-background-color: #eeeeee;
+    -fx-text-fill: #616161;
+}
+
+.badge-expired {
+    -fx-background-color: #ffebee;
+    -fx-text-fill: #c62828;
+}
+
+/* ---------- live feed ---------- */
+.feed-box {
+    -fx-background-color: #ffffff;
+    -fx-border-color: transparent transparent transparent #dfe6df;
+}
+
+.feed .list-cell {
+    -fx-font-size: 12px;
+    -fx-wrap-text: true;
+    -fx-pref-width: 230;
+}
+
+/* ---------- statistics ---------- */
+.kpi-card {
+    -fx-background-color: white;
+    -fx-background-radius: 10;
+    -fx-padding: 14 18 14 18;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.08), 8, 0, 0, 2);
+}
+
+.kpi-value {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2e7d32;
+}
+
+.kpi-big {
+    -fx-font-size: 54px;
+}
+
+.kpi-caption {
+    -fx-text-fill: #666;
+}
+
+.chart-bar {
+    -fx-bar-fill: #43a047;
+}
