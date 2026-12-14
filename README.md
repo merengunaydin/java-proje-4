@@ -180,7 +180,7 @@ Betikler projeyi yalnızca jar dosyası yoksa derler. **Kodu değiştirdikten so
 
 Jar'ı betik olmadan da çalıştırabilirsiniz: `java -jar target/campus-food.jar server|client|simulate [seçenekler]`.
 
-Proje IntelliJ IDEA, Eclipse ya da VS Code'da Maven projesi olarak doğrudan açılabilir (`pom.xml`).
+Proje IntelliJ IDEA, Eclipse ya da VS Code'da Maven projesi olarak doğrudan açılabilir (`pom.xml`)
 
 ## 6. Sık karşılaşılan sorunlar
 
